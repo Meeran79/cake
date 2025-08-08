@@ -1,0 +1,170 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar {
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    position: relative;
+}
+
+.navbars {
+    height: 60px;
+    width: 100%;
+    background-color: #f08632;
+    font-size: 23px;
+}
+
+.a {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.img {
+    position: relative;
+    height: auto;
+    overflow: hidden;
+}
+
+.img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.logo {
+    height: 60px;
+}
+
+.logocantainer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.gap {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-left: 600px;
+}
+
+.cart-text {
+    margin-left: -40px; 
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.currency,
+.language,
+.LOGIN {
+    justify-content: left;
+    font-size: 20px;
+    padding: 10px;
+    position: relative;
+    right: -40px;
+}
+
+.home {
+    background-color: black;
+    color: white;
+}
+
+
+.center-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px 50px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: sans-serif;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.center-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.center-box p {
+    font-size: 18px;
+    color: #666;
+}
+button{
+    color: white;
+    background-color:#f08632 ;
+    border: none;
+    font-size: 20px;
+}
+.footer-graphs {
+    background-color: #222;  
+    color: black;
+    padding: 50px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+  }
+  
+  .footer-graphs .container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .footer-graphs h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #f08632;
+  }
+  
+  .skill {
+    margin-bottom: 25px;
+    text-align: left;
+  }
+  
+  .skill p {
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  .skill-bar {
+    background-color:white;
+    border-radius: 30px;
+    height: 20px;
+    overflow: hidden;
+  }
+  
+  .skill-progress {
+    height: 100%;
+    background-color: #f08632;
+    border-radius: 30px 0 0 30px;
+    transition: width 1.2s ease-in-out;
+  }
+  .sev{
+      color: white       ;
+  font-size: x-large;
+    }
+ .color{
+     color: white;
+ }
+  
+
+
+
+
+
+
+
+
+
+
+
